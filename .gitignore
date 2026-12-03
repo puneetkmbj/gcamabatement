@@ -1,0 +1,21 @@
+.Rproj.user
+.Rhistory
+.RData
+*.Rcheck
+Rplots.pdf
+
+# GCAM project files are not kept in this repository
+*.dat
+*.proj
+
+# testthat failure output
+tests/testthat/_problems/
+
+# Spreadsheets are not kept in this repository
+*.xlsx
+
+# macOS folder files
+.DS_Store
+
+# Local editor and assistant settings
+.claude/

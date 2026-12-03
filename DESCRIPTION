@@ -1,0 +1,27 @@
+Package: gcamabatement
+Type: Package
+Title: GHG Abatement Waterfall and Wedge Charts from GCAM Project Files
+Version: 0.2.0
+Authors@R: person("Puneet", "Kamboj", role = c("aut", "cre"), email = "52960349+puneetkmbj@users.noreply.github.com")
+Description: Reads a GCAM project file (.dat, as written by rgcam) and compares
+    two scenarios. It splits the difference in greenhouse gas emissions into
+    sector and measure wedges, and draws them as a waterfall chart for one year
+    or a wedge chart over the full time series. The wedges add up to the
+    difference between the two scenarios by construction. An illustrative
+    example project with invented numbers is included.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+Imports:
+    dplyr,
+    ggplot2,
+    rgcam,
+    rlang,
+    scales,
+    tidyr
+Suggests:
+    svglite,
+    shiny,
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Config/roxygen2/version: 8.0.0
