@@ -19,3 +19,4 @@ tests/testthat/_problems/
 
 # Local editor and assistant settings
 .claude/
+paper/paper-draft.pdf

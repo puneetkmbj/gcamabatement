@@ -6,3 +6,9 @@
 ^Rplots\.pdf$
 ^METHODOLOGY\.md$
 ^\.claude$
+^LICENSE\.md$
+^CITATION\.cff$
+^CONTRIBUTING\.md$
+^CODE_OF_CONDUCT\.md$
+^\.github$
+^paper$

@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "gcamabatement: GHG abatement waterfall, wedge and cumulative charts from GCAM project files"
+type: software
+authors:
+  - family-names: Kamboj
+    given-names: Puneet
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   # TODO: add your ORCID
+version: 0.2.0
+license: MIT
+repository-code: "https://github.com/puneetkmbj/gcamabatement"
+keywords:
+  - GCAM
+  - integrated assessment model
+  - emissions abatement
+  - decomposition
+  - R
