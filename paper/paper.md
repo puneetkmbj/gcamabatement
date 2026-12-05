@@ -12,8 +12,9 @@ authors:
     # orcid: 0000-0000-0000-0000   # TODO: add your ORCID
     affiliation: 1
 affiliations:
-  - name: TODO, add your affiliation
+  - name: King Abdullah Petroleum Studies and Research Center (KAPSARC), Riyadh, Saudi Arabia
     index: 1
+    ror: 00qd31w11
 date: 4 December 2026
 bibliography: paper.bib
 ---
