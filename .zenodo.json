@@ -5,9 +5,16 @@
   "creators": [
     {
       "name": "Kamboj, Puneet",
-      "affiliation": "King Abdullah Petroleum Studies and Research Center (KAPSARC)"
+      "affiliation": "King Abdullah Petroleum Studies and Research Center (KAPSARC)",
+      "orcid": "0000-0003-0754-5188"
     }
   ],
   "license": "MIT",
-  "keywords": ["GCAM", "integrated assessment model", "emissions abatement", "decomposition", "R"]
+  "keywords": [
+    "GCAM",
+    "integrated assessment model",
+    "emissions abatement",
+    "decomposition",
+    "R"
+  ]
 }

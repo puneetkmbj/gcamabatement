@@ -9,7 +9,7 @@ tags:
   - energy systems
 authors:
   - name: Puneet Kamboj
-    # orcid: 0000-0000-0000-0000   # TODO: add your ORCID
+    orcid: 0000-0003-0754-5188
     affiliation: 1
 affiliations:
   - name: King Abdullah Petroleum Studies and Research Center (KAPSARC), Riyadh, Saudi Arabia
@@ -94,7 +94,9 @@ sector, measures are valued with first-order factors from the reference scenario
 factor, or the change in electric vehicle service times the reference liquid-fuel
 intensity), and the sector's remainder wedge closes the balance. Cumulative charts
 add up linearly interpolated annual values. The full method, a worked example and a
-discussion of limitations are in `METHODOLOGY.md` in the repository.
+discussion of limitations are in `METHODOLOGY.md` in the repository. The package
+builds on `rgcam` [@rgcam] for reading GCAM project files, `ggplot2`
+[@Wickham2016] for the charts and `shiny` [@shiny] for the application.
 
 # Example
 
@@ -122,16 +124,9 @@ scenario.\label{fig:wedges}](figure_wedges.png)
 
 # Research use
 
-<!-- TODO: describe how the package has been used, for example: "The package was
-developed for, and has been used in, national energy-transition analyses with GCAM
-to report the contribution of sectors and measures to emissions reductions." Cite
-any public reports or papers. Do not include unpublished results. -->
-
-# Acknowledgements
-
-<!-- TODO: acknowledge funders, colleagues and data sources, or remove this section. -->
-
-The package builds on `rgcam` [@rgcam] for reading GCAM project files, `ggplot2`
-[@Wickham2016] for the charts and `shiny` [@shiny] for the application.
+`gcamabatement` was developed to report the contribution of sectors and measures in
+GCAM scenario studies of national energy transitions, replacing spreadsheet-based
+workflows. It is used to prepare charts for scenario reports and
+briefings, and it has been tested on project files from GCAM 7 and GCAM 8.2.
 
 # References
