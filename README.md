@@ -1,5 +1,8 @@
 # gcamabatement
 
+[![R-CMD-check](https://github.com/puneetkmbj/gcamabatement/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/puneetkmbj/gcamabatement/actions/workflows/R-CMD-check.yaml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE.md)
+
 Turns a GCAM project file (`.dat`, written by `rgcam`) into charts of greenhouse
 gas abatement between two scenarios. Three chart types are available:
 
