@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "gcamabatement: GHG abatement waterfall, wedge and cumulative charts from GCAM project files"
+type: software
+authors:
+  - family-names: Kamboj
+    given-names: Puneet
+    affiliation: "King Abdullah Petroleum Studies and Research Center (KAPSARC)"
+    orcid: "https://orcid.org/0000-0003-0754-5188"
+  - family-names: Apeaning
+    given-names: Raphael
+    affiliation: "King Abdullah Petroleum Studies and Research Center (KAPSARC)"
+    orcid: "https://orcid.org/0000-0002-9318-1546"
+  - family-names: Hejazi
+    given-names: Mohamad
+    affiliation: "King Abdullah Petroleum Studies and Research Center (KAPSARC)"
+    orcid: "https://orcid.org/0000-0003-4194-2208"
+version: 0.2.0
+license: MIT
+repository-code: "https://github.com/puneetkmbj/gcamabatement"
+keywords:
+  - GCAM
+  - integrated assessment model
+  - emissions abatement
+  - decomposition
+  - R

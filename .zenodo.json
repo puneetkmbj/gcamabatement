@@ -1,0 +1,30 @@
+{
+  "title": "gcamabatement: GHG abatement waterfall, wedge and cumulative charts from GCAM project files",
+  "upload_type": "software",
+  "description": "An R package and Shiny app that reads a GCAM project file written by rgcam, splits the greenhouse gas difference between two scenarios into sector and measure wedges, and draws them as a waterfall chart, a wedge chart and a cumulative waterfall.",
+  "creators": [
+    {
+      "name": "Kamboj, Puneet",
+      "affiliation": "King Abdullah Petroleum Studies and Research Center (KAPSARC)",
+      "orcid": "0000-0003-0754-5188"
+    },
+    {
+      "name": "Apeaning, Raphael",
+      "affiliation": "King Abdullah Petroleum Studies and Research Center (KAPSARC)",
+      "orcid": "0000-0002-9318-1546"
+    },
+    {
+      "name": "Hejazi, Mohamad",
+      "affiliation": "King Abdullah Petroleum Studies and Research Center (KAPSARC)",
+      "orcid": "0000-0003-4194-2208"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "GCAM",
+    "integrated assessment model",
+    "emissions abatement",
+    "decomposition",
+    "R"
+  ]
+}

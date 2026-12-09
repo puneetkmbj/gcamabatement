@@ -1,0 +1,8 @@
+bibentry(
+  bibtype = "Manual",
+  title = "gcamabatement: GHG Abatement Waterfall, Wedge and Cumulative Charts from GCAM Project Files",
+  author = c(person("Puneet", "Kamboj"), person("Raphael", "Apeaning"), person("Mohamad", "Hejazi")),
+  year = "2026",
+  note = "R package version 0.2.0",
+  url = "https://github.com/puneetkmbj/gcamabatement"
+)
